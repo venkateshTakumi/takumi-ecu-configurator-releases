@@ -1,0 +1,7 @@
+{
+    "version":  "1.2.0",
+    "url":  "https://github.com/venkateshTakumi/takumi-ecu-configurator-releases/releases/download/v1.2.0/TMS_ECU_Configurator_Setup.exe",
+    "notes":  "New App updates page in the side panel: check for, download and install new versions of the configurator. Crash and hang reports are written to %TEMP%. Unsaved work is kept every 10 seconds and offered for restore after a crash or power loss.",
+    "sha256":  "8613abf70f618a6ac7c37d8efa19d214949dcf8fe4dd567000b5c9048483696a",
+    "signature":  "aQevLjz9x/vQ0/pv/J3nSdxv9j3TYq3l3hhq887tMIcgjz6wa0tkI+WhI1Hm01JA3hz3l5LwOjW/yNhIt1phDQ=="
+}
